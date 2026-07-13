@@ -1,3 +1,10 @@
-"scripts": {
-  "start": "serve -s build"
+{
+  "name": "getmecare-maintenance",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npx -y serve -s . -l $PORT"
+  },
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
 }
