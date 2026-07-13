@@ -1,3 +1,6 @@
+"scripts": {
+  "start": "serve -s . --listen $PORT"
+}
 {
   "name": "getmecare-maintenance",
   "version": "1.0.0",
